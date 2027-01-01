@@ -1,0 +1,21 @@
+[package]
+name = "speed-kind"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Keep water speed and speed over ground as separate kinds and refuse a mix."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/speed-kind"
+homepage = "https://github.com/SuperInstance/speed-kind"
+keywords = ["speed", "nmea", "kind"]
+categories = ["science"]
+
+[lib]
+name = "speed_kind"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
